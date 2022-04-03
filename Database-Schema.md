@@ -12,7 +12,7 @@
 
 * index on `email, unique: true`
 
-![](/frontend/public/images/dbv001.png)
+![](https://raw.githubusercontent.com/JDVien/LairBnB/main/frontend/public/images/dbv001.png)
 ##### LairBnB Postgres database schema
 
 
